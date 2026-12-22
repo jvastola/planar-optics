@@ -1,0 +1,15 @@
+[package]
+name = "planar-optics"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Engine-independent planar reflection geometry, reverse-Z off-axis projection, and texture sizing for stereo displays"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/jvastola/planar-optics"
+readme = "README.md"
+keywords = ["mirror", "graphics", "projection", "xr", "stereo"]
+categories = ["graphics", "game-development", "mathematics"]
+include = ["src/**", "examples/**", "tests/**", "README.md", "LICENSE-MIT", "LICENSE-APACHE", "CHANGELOG.md"]
+
+[dependencies]
+glam = "0.33.12"
